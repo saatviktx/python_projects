@@ -8,7 +8,11 @@
 - September 24: created Journal log; status = rusty 😬
 
 ##**October 2026**
+- no update, busy with Robotics
 
 ##**November 2026**
+- set up guidelines for science fair project
+- nothing else to be honest
 
 ##**December 2026**
+- started coding bagels, this is super hard for some reason...
